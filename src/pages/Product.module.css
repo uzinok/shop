@@ -1,0 +1,44 @@
+.page {
+  max-width: 560px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #6b6b6b;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.back:hover {
+  color: #1c1c1c;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.description {
+  margin: 0 0 20px;
+  color: #3d3d3d;
+}
+
+.price {
+  margin: 0 0 24px;
+  font-size: 20px;
+}
+
+.button {
+  height: 44px;
+  padding: 0 20px;
+  border: 0;
+  background: #1c1c1c;
+  color: #fff;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #333;
+}
